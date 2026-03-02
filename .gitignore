@@ -1,0 +1,30 @@
+# Anchor
+.anchor
+test-ledger
+
+# Rust
+target
+**/*.rs.bk
+
+# Node
+node_modules
+.yarn
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*-keypair.json
+
+# Logs
+*.log
